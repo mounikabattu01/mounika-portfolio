@@ -37,7 +37,7 @@ export default function Portfolio() {
             <CardContent className="p-6 space-y-4">
               <h2 className="text-2xl font-semibold">About Me</h2>
               <p>
-                Results-driven Data Scientist with 5+ years of experience specializing in Generative AI,
+                Results-driven Data Scientist with 6+ years of experience specializing in Generative AI,
                 LLM-based applications, Prompt Engineering, and SQL automation. Experienced in building
                 AI-powered systems using OpenAI, Azure Cognitive Search, Vector Databases, and FastAPI.
               </p>
